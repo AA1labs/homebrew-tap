@@ -1,6 +1,6 @@
 cask "raymate" do
-  version "0.1.9"
-  sha256 "693e1bf68756bbfde99cfd133ad91fd2298fd86c9790abc1129ed5f20ff5bcd5"
+  version "0.1.10"
+  sha256 "1c15d4d7242e74b044ca91f3a8433c22312cc4aa7d4b123e3aa389bc1f27b5b7"
 
   url "https://github.com/AA1labs/Raymate-releases/releases/download/v#{version}/RayMate_#{version}_universal.dmg"
   name "RayMate"
