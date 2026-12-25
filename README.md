@@ -14,5 +14,5 @@ dictation. Apple Silicon, macOS 12 or later. The app updates itself, so Homebrew
 and then leaves it alone.
 
 [DiskLyzer](https://aa1labs.com/disklyzer) shows what is using your disk and what is safe to
-remove. Apple Silicon, macOS 15 or later. It does not update itself, so use
-`brew upgrade --cask disklyzer`.
+remove. Apple Silicon, macOS 15 or later. The app updates itself from
+0.9.1 on.
