@@ -2,8 +2,7 @@ cask "disklyzer" do
   version "0.9.0"
   sha256 "114b14fade63c43152b99b289a8b941bed55869d436baf3708bfbb4b81a4194e"
 
-  url "https://github.com/AA1labs/DiskLyzer/releases/download/v#{version}/DiskLyzer-#{version}.dmg",
-      verified: "github.com/AA1labs/DiskLyzer/"
+  url "https://github.com/AA1labs/DiskLyzer/releases/download/v#{version}/DiskLyzer-#{version}.dmg"
   name "DiskLyzer"
   desc "Disk space explorer that shows what is safe to remove"
   homepage "https://aa1labs.com/disklyzer"
