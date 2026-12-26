@@ -1,6 +1,6 @@
 cask "disklyzer" do
-  version "0.9.3"
-  sha256 "b721a4ee4708ec6555648cfdee437754da84bb0ff976e32a39dc4ee181bf369e"
+  version "0.9.4"
+  sha256 "0472184831c80afc7057ec25a6873f254f09699fcda6c073463dd5402e43448c"
 
   url "https://github.com/AA1labs/DiskLyzer/releases/download/v#{version}/DiskLyzer-#{version}.dmg"
   name "DiskLyzer"
